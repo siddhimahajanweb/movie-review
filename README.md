@@ -72,8 +72,8 @@ Actual model performance metrics can be added here after evaluation.
 
 ## 📸 Project Screenshots
 
-Screenshots of data preprocessing, sentiment predictions and model evaluation will be added here.
-
+### Sentiment Prediction
+![Prediction](movie.png)
 ## 👩‍💻 Author
 
 **Siddhi Balaji Mahajan**
